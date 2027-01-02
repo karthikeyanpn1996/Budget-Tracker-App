@@ -1,3 +1,5 @@
+Check the "BudgetTrackerScreenshots" Folder for References
+
 1. "Monthly Transactions View": It has two drop-down bars. One for month and one for year. Once month and year are entered, press the "Fetch" Button. 
   You should be able to see the data and Balance at the end of that month. If it is the current month of the year, the balance shown in up-to-date.
   If any entry needs to be deleted from the Table, Press the "Remove Data" Button and select one or more entries. Then press the "Confirm" button. Else press the "Cancel" button.
